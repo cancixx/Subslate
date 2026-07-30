@@ -1,0 +1,12 @@
+venv/
+models/
+logs/
+output/
+temp/
+cache/
+resume_state.json
+__pycache__/
+*.pyc
+ffmpeg.zip
+ffmpeg_temp/
+python_installer.exe

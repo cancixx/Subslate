@@ -1,0 +1,16 @@
+llm:
+  base_url: "http://localhost:11434/v1"
+  model: "qwen2.5:32b-instruct"
+  api_key: "local"
+
+processing:
+  batch_size: 40
+  supported_extensions:
+    - ".srt"
+    - ".ass"
+    - ".vtt"
+
+paths:
+  output_dir: "output"
+  cache_dir: "cache"
+  logs_dir: "logs"
